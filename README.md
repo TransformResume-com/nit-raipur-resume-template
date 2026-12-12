@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-raipur-resume-template?ref=github)
 
-![NIT Raipur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a23d83-2b58-75bf-84d9-a08e4ffab1d8/1796329244062.webp)
+![NIT Raipur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a23d83-2b58-75bf-84d9-a08e4ffab1d8/1797044510877.webp)
 
 [Download the sample PDF](nit-raipur-resume-template.pdf)
 
