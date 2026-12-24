@@ -10,6 +10,14 @@
 
 A one-page A4 resume designed for NIT Raipur students and graduates applying for campus placements and internships. Features include a header with the college logo, education results table, thesis and seminar details, course projects, technical skills, work experience, internships, positions of responsibility, and achievements, all set in Palatino-style type at 10 pt for clear readability.
 
+## Who this is for
+
+Students and graduates of NIT Raipur writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+NIT Raipur resume template, NIT Raipur resume, NIT Raipur CV, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
